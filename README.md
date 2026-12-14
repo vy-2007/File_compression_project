@@ -2,7 +2,7 @@
 
 A lossless file compression and decompression utility built in **C++** using the **Huffman Coding algorithm**.
 
-**Authors:** Shivram Parkhi and Ishaan Jog
+
 
 The project implements Huffman coding from scratch, including frequency analysis, Huffman tree construction, binary encoding, bit packing, and reconstruction of the original file during decompression.
 
